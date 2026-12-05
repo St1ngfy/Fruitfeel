@@ -19,6 +19,7 @@ members = [
     "fly-compass",
     "fly-escape",
     "fly-escape-onboard",
+    "fly-navigator",
     "fly-pursuit",
     "flybrain",
     "flybrain-data",
@@ -206,6 +207,21 @@ requires-dist = [
 ]
 
 [[package]]
+name = "fly-navigator"
+version = "0.0.1"
+source = { editable = "demos/fly-navigator" }
+dependencies = [
+    { name = "flybrain-demo-api" },
+    { name = "flybrain-edge" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "flybrain-demo-api", editable = "packages/flybrain-demo-api" },
+    { name = "flybrain-edge", editable = "packages/flybrain-edge" },
+]
+
+[[package]]
 name = "fly-pursuit"
 version = "0.0.1"
 source = { editable = "demos/fly-pursuit" }
@@ -234,6 +250,7 @@ dependencies = [
     { name = "fly-compass" },
     { name = "fly-escape" },
     { name = "fly-escape-onboard" },
+    { name = "fly-navigator" },
     { name = "fly-pursuit" },
     { name = "flybrain-data" },
     { name = "flybrain-demo-api" },
@@ -255,6 +272,7 @@ requires-dist = [
     { name = "fly-compass", editable = "demos/fly-compass" },
     { name = "fly-escape", editable = "demos/fly-escape" },
     { name = "fly-escape-onboard", editable = "demos/fly-escape-onboard" },
+    { name = "fly-navigator", editable = "demos/fly-navigator" },
     { name = "fly-pursuit", editable = "demos/fly-pursuit" },
     { name = "flybrain-data", editable = "packages/flybrain-data" },
     { name = "flybrain-demo-api", editable = "packages/flybrain-demo-api" },

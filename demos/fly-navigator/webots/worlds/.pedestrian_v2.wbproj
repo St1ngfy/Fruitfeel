@@ -1,0 +1,5 @@
+Webots Project File version R2025a
+renderingDevicePerspectives: Pedestrian with wearable sensors:panorama;1;0.18;0;0
+renderingDevicePerspectives: Pedestrian with wearable sensors:Attention crop;1;0.65;190;0
+renderingDevicePerspectives: Pedestrian with wearable sensors:LiDAR;1;0.75;0;112
+renderingDevicePerspectives: Pedestrian with wearable sensors:Tactile handle;0;0.82;0;0

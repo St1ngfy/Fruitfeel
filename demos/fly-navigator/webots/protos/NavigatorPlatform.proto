@@ -1,0 +1,27 @@
+#VRML_SIM R2025a utf8
+
+PROTO NavigatorPlatform [
+  field SFInt32 width 64
+  field SFInt32 height 40
+  field MFString controllerArgs ["validation"]
+  field MFNode extraCameras []
+] {
+  Robot {
+    translation 0 0 1.25
+    name "fly navigator"
+    supervisor TRUE
+    controller "navigator_bridge"
+    controllerArgs IS controllerArgs
+    children [
+      Camera {
+        name "front"
+        width IS width
+        height IS height
+        fieldOfView 1.75
+      }
+      Group {
+        children IS extraCameras
+      }
+    ]
+  }
+}
